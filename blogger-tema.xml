@@ -92,7 +92,19 @@ header nav{display:flex;gap:26px}
 @media(max-width:720px){header nav{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-]]></b:skin></head>
+]]></b:skin><script>//<![CDATA[
+/* Ambil versi terkini laman dari GitHub. Kalau gagal, versi dalam tema ini yang keluar. */
+(function(){var A='suhaimiartpage/landing-page-jualan-kuih-raya',R=document.documentElement,siap=0;
+R.style.visibility='hidden';
+function buka(){siap=1;R.style.visibility=''}
+var had=setTimeout(buka,3000);
+fetch('https://raw.githubusercontent.com/'+A+'/main/index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+if(siap)return;if(t.indexOf('id="menu"')<0||t.indexOf('</html>')<0)throw 0;
+t=t.replace(/'gambar\//g,"'https://cdn.jsdelivr.net/gh/"+A+"@main/gambar/");
+function tulis(){if(siap)return;siap=1;clearTimeout(had);document.open();document.write(t);document.close();document.documentElement.style.visibility=''}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tulis);else tulis()
+}).catch(function(){clearTimeout(had);buka()})})();
+//]]></script></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <radialGradient id="gc" cx=".35" cy=".28" r=".8"><stop stop-color="#7d4630"/><stop offset=".5" stop-color="#4a2115"/><stop offset="1" stop-color="#2a0f09"/></radialGradient>
