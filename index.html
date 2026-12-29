@@ -2,6 +2,9 @@
 <html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dapur Seri Balang</title>
 <meta name="claude:search" content="Laman contoh kedai kuih raya dalam Bahasa Melayu. Pelanggan pilih balang kuih, isi poskod dan tarikh, lihat jumlah bayaran, kemudian hantar pesanan melalui WhatsApp. Warna hijau zamrud, merah penutup balang dan kuning mentega. Sample landing page, online order website, preorder biskut raya.">
+<meta name="description" content="Tempah kuih raya dalam balang: Almond London, tart nenas, semperit dan biskut suji.">
+<meta property="og:title" content="Dapur Seri Balang"><meta property="og:description" content="Pilih kuih raya, pilih tarikh, hantar pesanan di WhatsApp.">
+<meta property="og:image" content="https://contoh-kuih-raya-seri-balang.netlify.app/gambar/kongsi.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Yeseva+One&display=swap">
 <style>
 :root{--g:#0b4a3a;--d:#07362b;--b:#ffe3a0;--r:#c9182b;--w:#fff;--ink:#14261f;--mut:#4d6058;--line:#d9e0da}
@@ -22,11 +25,11 @@ header .in{display:flex;align-items:center;gap:26px;height:64px}
 header b{font:400 21px "Yeseva One",Georgia,serif;margin-right:auto;white-space:nowrap}
 header a{color:#fff;text-decoration:none;font-weight:500;padding:10px 0}
 #bag{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:var(--b);color:var(--d);font-weight:700}
-.hero{background:var(--g);color:#fff;overflow:hidden}
+.hero{position:relative;background:var(--g);color:#fff;overflow:hidden}
 .hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
 .hero .t{display:grid;gap:20px;justify-items:start;padding-block:48px}
 .hero p{font-size:18px;max-width:36ch}.hero small{font-size:15px;color:var(--b)}
-.pic{align-self:end}.pic svg,.pic img{display:block;width:100%;overflow:visible}
+.pic svg,.pic img{display:block;width:100%;overflow:visible}
 .facts{background:var(--b);color:var(--d)}
 .facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:22px}
 .facts b{display:block;font-size:18px}
@@ -35,9 +38,9 @@ section{padding-block:clamp(44px,6vw,80px)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px}
 .tabs button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--g);font-weight:600;color:var(--g)}
 .tabs [aria-pressed=true]{background:var(--g);color:#fff}
-#menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px}
+#menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
 .p{display:flex;flex-direction:column;gap:4px}
-.p .i{border-radius:14px;overflow:hidden;aspect-ratio:1;margin-bottom:8px}
+.p .i{border-radius:14px;overflow:hidden;aspect-ratio:5/4;margin-bottom:8px}
 .p .i svg,.p .i img{display:block;width:100%;height:100%;object-fit:cover}
 .p p{font-size:15px;color:var(--mut);flex:1}
 .p .f{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;min-height:48px}
@@ -80,9 +83,10 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px 
 #wa{width:100%;background:#08704a}#wa:hover{background:#065a3b}
 .lnk{min-height:44px;text-decoration:underline;font-weight:600}
 [hidden]{display:none!important}
-@media(max-width:940px){#menu{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){header nav{display:none}.hero .in,.two{grid-template-columns:minmax(0,1fr)}.hero .in{gap:0}.hero .t{padding-block:34px 24px;gap:16px}#menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.how ol{grid-template-columns:minmax(0,1fr);gap:24px}.how li{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:18px}.how li svg{grid-row:1/3}.facts .in{grid-template-columns:minmax(0,1fr);gap:10px}.p .add,.p .q{width:100%;justify-content:space-between}.p .add{justify-content:center}}
 header nav{display:flex;gap:26px}
+@media(min-width:721px){.hero .in{min-height:min(600px,78vh)}.pic{position:absolute;inset:0 0 0 40%}.pic img{height:100%;object-fit:cover;object-position:50% 72%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 16%);mask-image:linear-gradient(90deg,#0000,#000 16%)}}
+@media(max-width:720px){.pic{margin-inline:calc(-1*max(4vw,16px))}}
 @media(max-width:720px){header nav{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -114,7 +118,7 @@ header nav{display:flex;gap:26px}
 <li><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#07362b"/><rect x="24" y="28" width="52" height="48" rx="6" fill="#fff"/><path d="M24 42V34a6 6 0 0 1 6-6h40a6 6 0 0 1 6 6v8z" fill="#c9182b"/><path d="M37 22v12M63 22v12" stroke="#ffe3a0" stroke-width="5" stroke-linecap="round"/><path d="M39 59l8 8 15-16" stroke="#0b4a3a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Isi poskod dan tarikh</h3><p>Ambil sendiri atau minta kami hantar. Caj terus keluar.</p></li>
 <li><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#07362b"/><path d="M22 30h56a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H46L32 80V68H22a6 6 0 0 1-6-6V36a6 6 0 0 1 6-6z" fill="#ffe3a0"/><path d="M30 43h40M30 55h26" stroke="#0b4a3a" stroke-width="5" stroke-linecap="round"/></svg><h3>Hantar di WhatsApp</h3><p>Pesanan lengkap masuk ke WhatsApp kami bersama resit anda.</p></li></ol></div></section>
 <section id="info"><div class="in two"><div><h2>Terma preorder</h2><dl><div><dt>Tempoh</dt><dd>Sekarang sehingga 28 Februari 2027, atau bila slot penuh.</dd></div><div><dt>Edaran</dt><dd>Sabtu 20 Februari, 27 Februari dan 6 Mac 2027.</dd></div><div><dt>Semenanjung</dt><dd>RM10 bagi setiap pesanan.</dd></div><div><dt>Sabah, Sarawak dan Labuan</dt><dd>RM18 bagi setiap pesanan.</dd></div><div><dt>Ambil sendiri</dt><dd>Percuma, 10 pagi hingga 6 petang.</dd></div></dl></div>
-<div><h2>Soalan biasa</h2><details open><summary>Berapa lama kuih tahan?</summary><p>Sebulan dalam balang bertutup rapat, di tempat kering dan tidak kena matahari.</p></details><details><summary>Kalau kuih pecah masa penghantaran?</summary><p>Ambil gambar pada hari terima dan WhatsApp kami. Kami ganti balang yang rosak.</p></details><details><summary>Boleh tukar atau batalkan pesanan?</summary><p>Boleh, selewatnya tujuh hari sebelum tarikh edaran.</p></details><details><summary>Ada kacang dalam kuih?</summary><p>Almond London dan Biskut Mazola mengandungi kacang. Semua kuih dibuat di dapur yang sama, jadi beritahu kami jika ada alahan.</p></details></div></div></section>
+<div><h2>Soalan biasa</h2><details open><summary>Berapa lama kuih tahan?</summary><p>Sebulan dalam balang bertutup rapat, di tempat kering dan tidak kena matahari.</p></details><details><summary>Kalau kuih pecah masa penghantaran?</summary><p>Ambil gambar pada hari terima dan WhatsApp kami. Kami ganti balang yang rosak.</p></details><details><summary>Boleh tukar atau batalkan pesanan?</summary><p>Boleh, selewatnya tujuh hari sebelum tarikh edaran.</p></details><details><summary>Ada kacang dalam kuih?</summary><p>Almond London mengandungi almond. Semua kuih dibuat di dapur yang sama, jadi beritahu kami jika ada alahan.</p></details></div></div></section>
 <section class="end"><div class="in"><h2>Meja raya dah ada kuih?</h2><a class="btn" href="#kuih">Tempah sekarang</a></div></section>
 </main>
 <footer><div class="in"><span><b>Dapur Seri Balang</b><br>Isnin hingga Sabtu, 10 pagi hingga 6 petang</span><span>Ini laman contoh. Nama kedai, kuih, harga dan terma<br>boleh ditukar ikut kedai anda.</span></div></footer>
@@ -135,17 +139,15 @@ header nav{display:flex;gap:26px}
 {
 /* ===== TUKAR DI SINI UNTUK SETIAP PELANGGAN =====
    WA: nombor WhatsApp kedai, contoh '60xxxxxxxxx'. Kosong = pengguna pilih sendiri penerima.
-   img: nama fail gambar, contoh 'almond.jpg'. Kosong = guna ilustrasi. */
-const KEDAI='Dapur Seri Balang',WA='',HERO='';
+   img: nama fail gambar, contoh 'gambar/almond-london.jpg'. Kosong = guna ilustrasi. */
+const KEDAI='Dapur Seri Balang',WA='',HERO='gambar/hero.jpg';
 const P=[
-{id:'almond',n:'Almond London',d:'Coklat pekat, almond bakar di tengah.',h:38,k:'Biskut',bg:'#f2b8a8',img:''},
-{id:'tart',n:'Tart Nenas Gulung',d:'Jem nenas masak perlahan, kulit bermentega.',h:35,k:'Biskut',bg:'#c9182b',img:''},
-{id:'semperit',n:'Semperit',d:'Biskut susu yang lembut dan cair di mulut.',h:28,k:'Biskut',bg:'#0b4a3a',img:''},
-{id:'suji',n:'Biskut Suji',d:'Wangi minyak sapi, bersalut gula halus.',h:28,k:'Biskut',bg:'#7fb39c',img:''},
-{id:'mazola',n:'Biskut Mazola',d:'Kacang tanah sangai, rapuh dan berlemak.',h:28,k:'Biskut',bg:'#ffe3a0',img:''},
-{id:'corn',n:'Cornflakes Madu',d:'Rangup, disalut madu dan mentega.',h:30,k:'Biskut',bg:'#7a2032',img:''},
-{id:'set3',n:'Set Tiga Balang',d:'Almond London, Tart Nenas dan Semperit.',h:95,k:'Set hadiah',bg:'#ffe3a0',s:['almond','tart','semperit'],img:''},
-{id:'set4',n:'Set Empat Balang',d:'Set tiga balang ditambah Biskut Suji.',h:119,k:'Set hadiah',bg:'#f2b8a8',s:['almond','tart','semperit','suji'],img:''}];
+{id:'almond',n:'Almond London',d:'Coklat pekat, almond bakar di tengah.',h:38,k:'Biskut',bg:'#f2b8a8',img:'gambar/almond-london.jpg'},
+{id:'tart',n:'Tart Nenas Gulung',d:'Jem nenas masak perlahan, kulit bermentega.',h:35,k:'Biskut',bg:'#c9182b',img:'gambar/tart-nenas.jpg'},
+{id:'semperit',n:'Semperit',d:'Biskut susu yang lembut dan cair di mulut.',h:28,k:'Biskut',bg:'#0b4a3a',img:'gambar/semperit.jpg'},
+{id:'suji',n:'Biskut Suji',d:'Wangi minyak sapi, bersalut gula halus.',h:28,k:'Biskut',bg:'#7fb39c',img:'gambar/suji.jpg'},
+{id:'set3',n:'Set Tiga Balang',d:'Almond London, Tart Nenas dan Biskut Suji.',h:95,k:'Set hadiah',bg:'#ffe3a0',s:['almond','tart','suji'],img:'gambar/set-tiga.jpg'},
+{id:'set4',n:'Set Empat Balang',d:'Set tiga balang ditambah Semperit.',h:119,k:'Set hadiah',bg:'#f2b8a8',s:['almond','tart','semperit','suji'],img:'gambar/set-empat.jpg'}];
 const $=i=>document.getElementById(i),rm=n=>'RM'+n;
 const spot=[[50,45],[155,30],[258,62],[10,150],[104,136],[208,158],[300,170],[52,238],[154,252],[262,268],[-8,300],[100,330],[205,340]];
 const rot=[-14,22,-38,48,8,-20,30,-8,36,-28,12,-32,18];
