@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:js='false' b:responsive='true' b:version='2' lang='ms' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Dapur Seri Balang</title>
+<meta name="description" content="Tempah kuih raya dalam balang: Almond London, tart nenas, semperit dan biskut suji." />
+<meta property="og:title" content="Dapur Seri Balang" /><meta property="og:description" content="Pilih kuih raya, pilih tarikh, hantar pesanan di WhatsApp." />
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/kongsi.jpg" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Yeseva+One&amp;display=swap" />
+<b:skin><![CDATA[
+
+:root{--g:#0b4a3a;--d:#07362b;--b:#ffe3a0;--r:#c9182b;--w:#fff;--ink:#14261f;--mut:#4d6058;--line:#d9e0da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--w);color:var(--ink);color-scheme:light;font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,4.4vw,54px)}h2{font-size:clamp(30px,4vw,42px)}
+h3{margin:0;font-size:17px;line-height:1.3}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:99px;background:var(--r);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#a81022}
+header{position:sticky;top:0;z-index:5;background:var(--d);color:#fff}
+header .in{display:flex;align-items:center;gap:26px;height:64px}
+header b{font:400 21px "Yeseva One",Georgia,serif;margin-right:auto;white-space:nowrap}
+header a{color:#fff;text-decoration:none;font-weight:500;padding:10px 0}
+#bag{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:var(--b);color:var(--d);font-weight:700}
+.hero{position:relative;background:var(--g);color:#fff;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.hero .t{display:grid;gap:20px;justify-items:start;padding-block:48px}
+.hero p{font-size:18px;max-width:36ch}.hero small{font-size:15px;color:var(--b)}
+.pic svg,.pic img{display:block;width:100%;overflow:visible}
+.facts{background:var(--b);color:var(--d)}
+.facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:22px}
+.facts b{display:block;font-size:18px}
+section{padding-block:clamp(44px,6vw,80px)}
+.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--g);font-weight:600;color:var(--g)}
+.tabs [aria-pressed=true]{background:var(--g);color:#fff}
+#menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.p{display:flex;flex-direction:column;gap:4px}
+.p .i{border-radius:14px;overflow:hidden;aspect-ratio:5/4;margin-bottom:8px}
+.p .i svg,.p .i img{display:block;width:100%;height:100%;object-fit:cover}
+.p p{font-size:15px;color:var(--mut);flex:1}
+.p .f{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;min-height:48px}
+.p .f b{font-size:18px}
+.add{min-height:44px;padding:0 18px;border-radius:99px;background:var(--g);color:#fff;font-weight:700}
+.add:hover{background:var(--d)}
+.q{display:inline-flex;align-items:center;border-radius:99px;background:var(--b);color:var(--d);font-weight:700}
+.q button{width:44px;height:44px;font-size:22px;line-height:1}.q span{min-width:20px;text-align:center}
+.how{background:var(--g);color:#fff}
+.how ol{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.how li svg{width:76px;height:76px;display:block;margin-bottom:14px}
+.how h3{font-size:21px;margin-bottom:4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px)}
+dl{margin:22px 0 0}dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+dt{font-weight:700}dd{margin:0}
+details{border-top:1px solid var(--line)}details:first-of-type{margin-top:22px}
+summary{cursor:pointer;font-weight:700;padding:14px 0}details p{padding-bottom:16px;max-width:60ch}
+.end{background:var(--r);color:#fff}.end .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.end .btn{background:#fff;color:#a81022}
+footer{background:var(--d);color:#fff;padding-block:32px 110px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:15px}
+#fab{position:fixed;z-index:6;left:50%;bottom:16px;transform:translateX(-50%);width:min(460px,calc(100% - 32px));min-height:58px;padding:6px 8px 6px 22px;border-radius:99px;background:var(--d);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:space-between;box-shadow:0 8px 28px #0005;border:2px solid var(--b)}
+#fab[hidden]{display:none}#fab i{font-style:normal;background:var(--b);color:var(--d);padding:9px 18px;border-radius:99px}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(480px,100%);max-width:100%;height:100%;max-height:100%;background:#fff;color:var(--ink)}
+dialog::backdrop{background:#07362bb3}
+.dh{position:sticky;top:0;z-index:1;background:var(--g);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 12px 12px 20px}
+.dh h2{font-size:25px}.dh button{width:44px;height:44px;font-size:28px;line-height:1}
+.db{padding:16px 20px 32px;display:grid;gap:18px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row small{display:block;font-size:14px;color:var(--mut)}
+label,.lb{display:grid;gap:5px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid #82938a;border-radius:10px;background:#fff;font-size:16px;font-weight:400}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{min-height:48px;border-radius:10px;border:1.5px solid #82938a;font-weight:600}
+.seg [aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.sum{background:var(--b);color:var(--d);border-radius:14px;padding:14px 18px}
+.sum div{display:flex;justify-content:space-between}.sum .tt{font-size:22px;font-weight:700}
+.qr{display:flex;gap:16px;align-items:center}.qr svg{width:92px;flex:none}
+#err{color:#a81022;font-weight:600}#err:empty{display:none}
+#wa{width:100%;background:#08704a}#wa:hover{background:#065a3b}
+.lnk{min-height:44px;text-decoration:underline;font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:720px){header nav{display:none}.hero .in,.two{grid-template-columns:minmax(0,1fr)}.hero .in{gap:0}.hero .t{padding-block:34px 24px;gap:16px}#menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.how ol{grid-template-columns:minmax(0,1fr);gap:24px}.how li{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:18px}.how li svg{grid-row:1/3}.facts .in{grid-template-columns:minmax(0,1fr);gap:10px}.p .add,.p .q{width:100%;justify-content:space-between}.p .add{justify-content:center}}
+header nav{display:flex;gap:26px}
+@media(min-width:721px){.hero .in{min-height:min(600px,78vh)}.pic{position:absolute;inset:0 0 0 40%}.pic img{height:100%;object-fit:cover;object-position:50% 72%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 16%);mask-image:linear-gradient(90deg,#0000,#000 16%)}}
+@media(max-width:720px){.pic{margin-inline:calc(-1*max(4vw,16px))}}
+@media(max-width:720px){header nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+]]></b:skin></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="gc" cx=".35" cy=".28" r=".8"><stop stop-color="#7d4630"/><stop offset=".5" stop-color="#4a2115"/><stop offset="1" stop-color="#2a0f09"/></radialGradient>
+<radialGradient id="gy" cx=".35" cy=".28" r=".85"><stop stop-color="#fff0ae"/><stop offset=".6" stop-color="#f6cf66"/><stop offset="1" stop-color="#d99a32"/></radialGradient>
+<radialGradient id="gw" cx=".35" cy=".28" r=".85"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f6efe2"/><stop offset="1" stop-color="#cdbb9e"/></radialGradient>
+<radialGradient id="gm" cx=".35" cy=".28" r=".85"><stop stop-color="#ffd37a"/><stop offset=".55" stop-color="#e79a35"/><stop offset="1" stop-color="#a95a17"/></radialGradient>
+<linearGradient id="gt" x2="0" y2="1"><stop stop-color="#ffe79d"/><stop offset=".55" stop-color="#eebb54"/><stop offset="1" stop-color="#bf7b25"/></linearGradient>
+<linearGradient id="gl"><stop stop-color="#8f0c1b"/><stop offset=".25" stop-color="#f0404f"/><stop offset=".6" stop-color="#d01c2f"/><stop offset="1" stop-color="#7d0a17"/></linearGradient>
+<linearGradient id="gb"><stop stop-color="#8a5a16"/><stop offset=".35" stop-color="#ffe08a"/><stop offset="1" stop-color="#94601a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffd777" stop-opacity=".75"/><stop offset="1" stop-color="#ffd777" stop-opacity="0"/></radialGradient>
+<clipPath id="jc"><rect x="8" y="42" width="164" height="206" rx="24"/></clipPath>
+<g id="cup"><circle r="49" fill="#e9dcc0" stroke="#fffaf0" stroke-width="9" stroke-dasharray="8 7"/><circle r="44" fill="#d8c59e"/></g>
+<g id="almond"><use href="#cup"/><circle r="39" fill="url(#gc)"/><path d="M-26-14Q-16-30 4-31" stroke="#c08a70" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/><g fill="#f3d49a"><path d="M-14-6l9-7 5 6-8 6zM4-16l10 1-2 8-9-2zM10 2l8-4 4 7-8 4zM-8 8l8-2 3 8-9 1zM-22 6l7 1-1 8-7-3zM6 16l8 0 0 7-8-1zM-4-22l7-2 1 6-7 1z"/></g></g>
+<g id="tart"><rect x="-54" y="-26" width="108" height="54" rx="24" fill="url(#gt)"/><path d="M-32-24q8 26 0 50M-16-26q8 27 0 53M0-26q8 27 0 53M16-26q8 27 0 53" stroke="#b9772a" stroke-width="3.5" fill="none" opacity=".55"/><ellipse cx="38" cy="1" rx="15" ry="25" fill="#f8d47c"/><ellipse cx="39" cy="1" rx="10" ry="17" fill="#a8480f"/><ellipse cx="37" cy="-4" rx="4" ry="7" fill="#e08a35"/></g>
+<g id="semperit"><g fill="url(#gy)" stroke="#d29a3a" stroke-width="1.5"><ellipse id="pt" cy="-29" rx="14" ry="21"/><use href="#pt" transform="rotate(45)"/><use href="#pt" transform="rotate(90)"/><use href="#pt" transform="rotate(135)"/><use href="#pt" transform="rotate(180)"/><use href="#pt" transform="rotate(225)"/><use href="#pt" transform="rotate(270)"/><use href="#pt" transform="rotate(315)"/></g><circle r="16" fill="#eebd55"/><circle r="10" fill="#c9182b"/><circle cx="-3" cy="-4" r="3" fill="#ff9aa2"/></g>
+<g id="suji"><circle r="44" fill="url(#gw)"/><path d="M-20-6l12-9 10 8 11-6M-4 14l9-7 8 6" stroke="#d8c8aa" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g fill="#fff"><circle cx="-18" cy="14" r="4"/><circle cx="16" cy="-22" r="3"/><circle cx="-6" cy="-28" r="4"/><circle cx="24" cy="8" r="3"/></g></g>
+<g id="mazola"><circle r="44" fill="url(#gm)"/><path d="M-30-12Q-22-32 0-35" stroke="#fff3c9" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/><ellipse rx="12" ry="18" transform="rotate(30)" fill="#f7dfae" stroke="#b9722a" stroke-width="2"/><path d="M-6 10L6-10" stroke="#c98d45" stroke-width="2"/></g>
+<g id="corn"><use href="#cup"/><g stroke="#b96b14" stroke-width="1.5"><path fill="#e8982c" d="M-36 0q8-24 26-20 10 12-2 28-16 8-24-8z"/><path fill="#f6bb4a" d="M-6-34q24-6 32 10-2 18-20 18-18-8-12-28z"/><path fill="#f1a836" d="M4 0q20-10 32 6-4 22-22 22-16-10-10-28z"/><path fill="#ffce66" d="M-26 10q16-10 30 2 2 20-14 24-18-6-16-26z"/><path fill="#ffd981" d="M-14-12q14-10 26 0 2 16-12 20-16-4-14-20z"/></g></g>
+</defs></svg>
+<header><div class="in"><b>Dapur Seri Balang</b><nav><a href="#kuih">Kuih</a><a href="#cara">Cara tempah</a><a href="#info">Penghantaran</a></nav><button id="bag" type="button">Bakul <span id="bn">0</span></button></div></header>
+<main>
+<div class="hero"><div class="in"><div class="t"><h1>Kuih raya siap sebalang, terus ke rumah</h1><p>Dibakar sedikit demi sedikit di dapur kami. Pilih kuih, pilih tarikh, dan kami siapkan untuk raya.</p><a class="btn" href="#kuih">Pilih kuih raya</a><small>Tempahan dibuka sehingga 28 Februari 2027</small></div><div class="pic" id="hero"></div></div></div>
+<div class="facts"><div class="in"><div><b>Dari RM28 sebalang</b>50 keping setiap balang</div><div><b>Hantar satu Malaysia</b>Caj dikira ikut poskod</div><div><b>Bayar dengan DuitNow QR</b>Hantar resit di WhatsApp</div></div></div>
+<section id="kuih"><div class="in"><div class="bar"><h2>Pilih kuih anda</h2><div class="tabs" id="tabs"></div></div><div id="menu"></div></div></section>
+<section class="how" id="cara"><div class="in"><h2>Tempah dalam tiga langkah</h2><ol>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#07362b"/><use href="#semperit" transform="translate(50 50) scale(.72)"/></svg><h3>Pilih kuih</h3><p>Tekan Tambah pada kuih yang anda mahu. Jumlah dikira sendiri.</p></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#07362b"/><rect x="24" y="28" width="52" height="48" rx="6" fill="#fff"/><path d="M24 42V34a6 6 0 0 1 6-6h40a6 6 0 0 1 6 6v8z" fill="#c9182b"/><path d="M37 22v12M63 22v12" stroke="#ffe3a0" stroke-width="5" stroke-linecap="round"/><path d="M39 59l8 8 15-16" stroke="#0b4a3a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Isi poskod dan tarikh</h3><p>Ambil sendiri atau minta kami hantar. Caj terus keluar.</p></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#07362b"/><path d="M22 30h56a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H46L32 80V68H22a6 6 0 0 1-6-6V36a6 6 0 0 1 6-6z" fill="#ffe3a0"/><path d="M30 43h40M30 55h26" stroke="#0b4a3a" stroke-width="5" stroke-linecap="round"/></svg><h3>Hantar di WhatsApp</h3><p>Pesanan lengkap masuk ke WhatsApp kami bersama resit anda.</p></li></ol></div></section>
+<section id="info"><div class="in two"><div><h2>Terma preorder</h2><dl><div><dt>Tempoh</dt><dd>Sekarang sehingga 28 Februari 2027, atau bila slot penuh.</dd></div><div><dt>Edaran</dt><dd>Sabtu 20 Februari, 27 Februari dan 6 Mac 2027.</dd></div><div><dt>Semenanjung</dt><dd>RM10 bagi setiap pesanan.</dd></div><div><dt>Sabah, Sarawak dan Labuan</dt><dd>RM18 bagi setiap pesanan.</dd></div><div><dt>Ambil sendiri</dt><dd>Percuma, 10 pagi hingga 6 petang.</dd></div></dl></div>
+<div><h2>Soalan biasa</h2><details open=""><summary>Berapa lama kuih tahan?</summary><p>Sebulan dalam balang bertutup rapat, di tempat kering dan tidak kena matahari.</p></details><details><summary>Kalau kuih pecah masa penghantaran?</summary><p>Ambil gambar pada hari terima dan WhatsApp kami. Kami ganti balang yang rosak.</p></details><details><summary>Boleh tukar atau batalkan pesanan?</summary><p>Boleh, selewatnya tujuh hari sebelum tarikh edaran.</p></details><details><summary>Ada kacang dalam kuih?</summary><p>Almond London mengandungi almond. Semua kuih dibuat di dapur yang sama, jadi beritahu kami jika ada alahan.</p></details></div></div></section>
+<section class="end"><div class="in"><h2>Meja raya dah ada kuih?</h2><a class="btn" href="#kuih">Tempah sekarang</a></div></section>
+</main>
+<footer><div class="in"><span><b>Dapur Seri Balang</b><br />Isnin hingga Sabtu, 10 pagi hingga 6 petang</span><span>Ini laman contoh. Nama kedai, kuih, harga dan terma<br />boleh ditukar ikut kedai anda.</span></div></footer>
+<button id="fab" type="button" hidden=""><span id="ft"></span><i>Lihat bakul</i></button>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt">Bakul anda</h2><button type="button" id="cls" aria-label="Tutup">×</button></div>
+<div class="db"><div id="none"><p>Bakul masih kosong. Pilih kuih dulu, kemudian kembali ke sini.</p></div>
+<form id="frm" novalidate="" style="display:grid;gap:18px"><div id="list"></div>
+<div class="lb"><span>Cara terima</span><div class="seg"><button type="button" data-m="hantar">Hantar ke rumah</button><button type="button" data-m="ambil">Ambil sendiri</button></div></div>
+<label id="lp">Poskod<input id="pos" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="43000" /></label>
+<label id="la">Alamat penuh<textarea id="adr" rows="2" autocomplete="street-address"></textarea></label>
+<label>Tarikh<select id="tar"><option>Sabtu, 20 Februari 2027</option><option>Sabtu, 27 Februari 2027</option><option>Sabtu, 6 Mac 2027</option></select></label>
+<label>Nama<input id="nam" autocomplete="name" /></label>
+<label>Nota (jika ada)<input id="not" placeholder="Contoh: tolong bungkus sebagai hadiah" /></label>
+<div class="sum" id="sum" aria-live="polite"></div>
+<div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" aria-hidden="true"><rect x="2" y="2" width="88" height="88" rx="10" fill="#fff" stroke="#c9182b" stroke-width="3" stroke-dasharray="7 5"/><text x="46" y="43" text-anchor="middle" font-size="15" font-weight="700" fill="#14261f">QR</text><text x="46" y="60" text-anchor="middle" font-size="13" fill="#14261f">kedai anda</text></svg><p>QR DuitNow kedai diletakkan di sini. Pelanggan imbas, bayar, dan hantar resit di WhatsApp.</p></div>
+<p id="err" role="alert"></p><a class="btn" id="wa" href="#" target="_blank" rel="noopener">Hantar pesanan di WhatsApp</a><button type="button" class="lnk" id="cp">Salin teks pesanan</button></form></div></dialog>
+<div style="display:none"><b:section id="utama" showaddelement="no"></b:section></div>
+<script>//<![CDATA[
+
+{
+/* ===== TUKAR DI SINI UNTUK SETIAP PELANGGAN =====
+   WA: nombor WhatsApp kedai, contoh '60xxxxxxxxx'. Kosong = pengguna pilih sendiri penerima.
+   img: nama fail gambar, contoh 'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/almond-london.jpg'. Kosong = guna ilustrasi. */
+const KEDAI='Dapur Seri Balang',WA='',HERO='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/hero.jpg';
+const P=[
+{id:'almond',n:'Almond London',d:'Coklat pekat, almond bakar di tengah.',h:38,k:'Biskut',bg:'#f2b8a8',img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/almond-london.jpg'},
+{id:'tart',n:'Tart Nenas Gulung',d:'Jem nenas masak perlahan, kulit bermentega.',h:35,k:'Biskut',bg:'#c9182b',img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/tart-nenas.jpg'},
+{id:'semperit',n:'Semperit',d:'Biskut susu yang lembut dan cair di mulut.',h:28,k:'Biskut',bg:'#0b4a3a',img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/semperit.jpg'},
+{id:'suji',n:'Biskut Suji',d:'Wangi minyak sapi, bersalut gula halus.',h:28,k:'Biskut',bg:'#7fb39c',img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/suji.jpg'},
+{id:'set3',n:'Set Tiga Balang',d:'Almond London, Tart Nenas dan Biskut Suji.',h:95,k:'Set hadiah',bg:'#ffe3a0',s:['almond','tart','suji'],img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/set-tiga.jpg'},
+{id:'set4',n:'Set Empat Balang',d:'Set tiga balang ditambah Semperit.',h:119,k:'Set hadiah',bg:'#f2b8a8',s:['almond','tart','semperit','suji'],img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/gambar/set-empat.jpg'}];
+const $=i=>document.getElementById(i),rm=n=>'RM'+n;
+const spot=[[50,45],[155,30],[258,62],[10,150],[104,136],[208,158],[300,170],[52,238],[154,252],[262,268],[-8,300],[100,330],[205,340]];
+const rot=[-14,22,-38,48,8,-20,30,-8,36,-28,12,-32,18];
+const u=(id,x,y,r,s)=>`<use href="#${id}" transform="translate(${x} ${y}) rotate(${r}) scale(${s})"/>`;
+const tile=p=>{let g='';if(p.s){const n=p.s.length,z=n>3?.62:.78;g='<path d="M-10 232H310V310H-10z" fill="#0b4a3a"/>'+(n>3?p.s.map((k,i)=>jar(k,[24,162,-1+36,151][i]-(i>1?10:0),[8,8,122,122][i],z)):p.s.map((k,i)=>jar(k,[82,12,150][i],[2,92,92][i],z))).join('')}
+else spot.forEach(([x,y],i)=>{g+=`<ellipse cx="${x+9}" cy="${y+12}" rx="48" ry="${p.id=='tart'?34:47}" transform="rotate(${p.id=='tart'?rot[i]:0} ${x+9} ${y+12})" fill="#1a0805" opacity=".26"/>`+u(p.id,x,y,rot[i],1)});
+return `<svg viewBox="0 0 300 300" role="img" aria-label="${p.n}"><rect width="300" height="300" fill="${p.bg}"/>${g}</svg>`};
+function jar(k,x,y,s){let c='';for(let r=0;r<5;r++)for(let i=0;i<4;i++)c+=u(k,(r%2?2:28)+i*54,232-r*44,rot[(r*4+i)%13]*(k=='tart'?.6:1),.62);
+return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="104" cy="248" rx="100" ry="12" fill="#04211a" opacity=".45"/><rect x="8" y="42" width="164" height="206" rx="24" fill="#33251a"/><g clip-path="url(#jc)">${c}<path d="M130 40h50v212h-50z" fill="#1a0805" opacity=".2"/><path d="M8 42h164v14H8z" fill="#1a0805" opacity=".3"/></g><rect x="8" y="42" width="164" height="206" rx="24" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".6" stroke-width="3"/><path d="M24 72v140" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".5"/><rect x="2" y="6" width="176" height="42" rx="9" fill="url(#gl)"/><path d="M12 20h156M12 29h156M12 38h156" stroke="#5f0711" stroke-width="2" opacity=".45"/><rect x="8" y="2" width="164" height="10" rx="5" fill="#f4606c"/></g>`}
+const hero=()=>`<svg viewBox="0 0 760 520" role="img" aria-label="Balang kuih raya bertutup merah di atas meja, bersama pelita">
+<g fill="none" stroke="#1b6a55" stroke-width="3">${[...Array(18).keys()].map(i=>`<path d="M${i*120-20} 0l60 60 60-60M${i*120-20} 120l60-60 60 60M${i*120+40} 24l22 36-22 36-22-36z"/>`).join('')}</g>
+<circle cx="640" cy="176" r="190" fill="url(#glow)"/>
+<path d="M-28 384H2400V524H-28z" fill="#c9182b"/><path d="M-28 384H2400v12H-28z" fill="#e8505c"/>
+<g fill="none" stroke="#ffe3a0" stroke-width="2.5" opacity=".55">${[...Array(40)].map((_,i)=>`<path d="M${i*60-20} 490l20-20 20 20-20 20z"/>`).join('')}</g>
+${jar('suji',120,72,.86)}${jar('almond',300,72,.86)}${jar('tart',10,142,1.08)}${jar('semperit',212,142,1.08)}${jar('mazola',414,142,1.08)}
+<ellipse cx="672" cy="424" rx="76" ry="11" fill="#5f0711" opacity=".6"/><path d="M604 420q56-14 112 0l-10-20q-30-8-30-34h-32q0 26-30 34z" fill="url(#gb)"/><path d="M606 330h108q0 44-54 44t-54-44z" fill="url(#gb)"/><rect x="600" y="318" width="120" height="16" rx="8" fill="url(#gb)"/><rect x="648" y="290" width="24" height="30" rx="4" fill="url(#gb)"/><path d="M660 206q34 46 20 72-20 22-40 0-14-28 20-72z" fill="#ff9d2e"/><path d="M660 238q17 24 10 40-10 10-20 0-7-14 10-40z" fill="#fff3b8"/>
+${[['tart',120,470,-8],['semperit',196,482,10],['almond',270,468,0],['mazola',560,476,0],['suji',632,484,0]].map(([k,x,y,r])=>`<ellipse cx="${x+8}" cy="${y+26}" rx="40" ry="12" fill="#5f0711" opacity=".55"/>`+u(k,x,y,r,.74)).join('')}</svg>`;
+let S={c:{suji:0},m:'hantar',f:'Semua'};
+const n=()=>P.reduce((a,p)=>a+(S.c[p.id]||0),0),sub=()=>P.reduce((a,p)=>a+(S.c[p.id]||0)*p.h,0);
+const east=v=>{v=+v.slice(0,2);return v>=87&&v<=98};
+const okp=v=>/^\d{5}$/.test(v)&&+v>=1000&&+v<=98859;
+const fee=()=>S.m=='ambil'?0:okp($('pos').value)?(east($('pos').value)?18:10):null;
+const qty=p=>`<span class="q"><button type="button" data-d="-1" data-id="${p.id}" aria-label="Kurangkan ${p.n}">−</button><span>${S.c[p.id]}</span><button type="button" data-d="1" data-id="${p.id}" aria-label="Tambah ${p.n}">+</button></span>`;
+const act=p=>S.c[p.id]?qty(p):`<button type="button" class="add" data-d="1" data-id="${p.id}" aria-label="Tambah ${p.n}">Tambah</button>`;
+function menu(){$('tabs').innerHTML=['Semua','Biskut','Set hadiah'].map((t,i)=>`<button type="button" id="tab${i}" data-f="${t}" aria-pressed="${t==S.f}">${t}</button>`).join('');
+$('menu').innerHTML=P.filter(p=>S.f=='Semua'||p.k==S.f).map(p=>`<article class="p"><div class="i">${p.img?`<img src="${p.img}" alt="${p.n}" loading="lazy">`:tile(p)}</div><h3>${p.n}</h3><p>${p.d}</p><div class="f"><b>${rm(p.h)}</b><span id="a-${p.id}"></span></div></article>`).join('')}
+function sums(){const f=fee(),s=sub();$('sum').innerHTML=`<div><span>Kuih</span><span>${rm(s)}</span></div><div><span>${S.m=='ambil'?'Ambil sendiri':'Penghantaran'}</span><span>${f==null?'Isi poskod':f?rm(f):'Percuma'}</span></div><div class="tt"><span>Jumlah</span><span>${rm(s+(f||0))}</span></div>`;$('wa').href=link()}
+function draw(){P.forEach(p=>{const e=$('a-'+p.id);if(e){e.innerHTML=act(p)}});const k=n();$('bn').textContent=k;$('fab').hidden=!k;$('ft').textContent=`${k} item, ${rm(sub())}`;$('none').hidden=!!k;$('frm').hidden=!k;
+$('list').innerHTML=P.filter(p=>S.c[p.id]).map(p=>`<div class="row"><span><b>${p.n}</b><small>${rm(p.h)} × ${S.c[p.id]} = ${rm(p.h*S.c[p.id])}</small></span>${qty(p)}</div>`).join('');
+document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==S.m));$('lp').hidden=$('la').hidden=S.m=='ambil';sums()}
+const v=i=>$(i).value.trim();
+function text(){const f=fee();return [`Salam ${KEDAI}, saya nak tempah kuih raya:`,'',...P.filter(p=>S.c[p.id]).map(p=>`${S.c[p.id]} x ${p.n}: ${rm(p.h*S.c[p.id])}`),'',S.m=='ambil'?'Ambil sendiri':`Penghantaran: ${rm(f||0)}`,`Jumlah: ${rm(sub()+(f||0))}`,'',`Nama: ${v('nam')}`,`Tarikh: ${v('tar')}`,...(S.m=='ambil'?[]:[`Alamat: ${v('adr')}, ${v('pos')}`]),...(v('not')?[`Nota: ${v('not')}`]:[])].join('\n')}
+function link(){return `https://wa.me/${WA}?text=${encodeURIComponent(text())}`}
+function bad(){const x=S.m=='hantar'&&!okp(v('pos'))?['pos','Isi poskod lima angka dulu.']:S.m=='hantar'&&!v('adr')?['adr','Isi alamat penghantaran dulu.']:!v('nam')?['nam','Isi nama anda dulu.']:0;$('err').textContent=x?x[1]:'';if(x)$(x[0]).focus();return !!x}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.f){S.f=d.f;menu();draw();document.querySelector(`[data-f="${d.f}"]`).focus()}
+if(d.id){const par=b.closest('#list')?'#list':'#menu';S.c[d.id]=Math.max(0,Math.min(99,(S.c[d.id]||0)+ +d.d));draw();(document.querySelector(`${par} [data-id="${d.id}"][data-d="${d.d}"]`)||document.querySelector(`${par} [data-id="${d.id}"]`)||(par=='#list'?$('cls'):null))?.focus({preventScroll:true})}
+if(d.m){S.m=d.m;$('err').textContent='';draw()}});
+$('bag').onclick=$('fab').onclick=()=>$('dlg').showModal();$('cls').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
+$('frm').addEventListener('input',()=>{$('err').textContent='';sums()});$('frm').onsubmit=e=>e.preventDefault();
+$('wa').onclick=e=>{if(bad())e.preventDefault()};
+$('cp').onclick=async()=>{if(bad())return;try{await navigator.clipboard.writeText(text());$('cp').textContent='Teks sudah disalin'}catch{$('cp').textContent='Tidak dapat disalin, guna butang WhatsApp'}setTimeout(()=>$('cp').textContent='Salin teks pesanan',2500)};
+const F=['pos','adr','tar','nam','not'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({S,f:F.map(i=>$(i).value),o:$('dlg').open}));
+const start=d=>{if(d?.S){S=d.S;F.forEach((i,k)=>{if(d.f[k])$(i).value=d.f[k]})}$('hero').innerHTML=HERO?`<img src="${HERO}" alt="Balang kuih raya">`:hero();menu();draw();if(d?.o)$('dlg').showModal()};
+hot?.ready?hot.ready(start):start({});
+}
+
+//]]></script>
+</body>
+</html>
