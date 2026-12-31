@@ -4,7 +4,7 @@
 <head>
     <meta charset='UTF-8'/>
     <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
-    <title>Servis Bina Salepage Kuih Raya 2027 - Hanya RM150</title>
+    <title>Perkhidmatan Membina Salepage Kuih Raya 2027 - Hanya RM150</title>
     <b:skin><![CDATA[
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         body { background-color: #fffdf9; color: #333; line-height: 1.6; }
@@ -80,10 +80,10 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <!-- Hero Section -->
     <div class='hero'>
         <div class='container'>
-            <span class='badge'>PROMOSI KHAS USAHAWAN KUIH RAYA 2027</span>
-            <h1>NAK JUAL KUIH RAYA TAPI MASIH TIADA SALEPAGE? KAMI BUATKAN UNTUK ANDA!</h1>
-            <p>Urus tempahan kuih raya dengan lebih kemas, pantas &amp; meyakinkan pelanggan. <strong>Bayar sekali dan boleh guna sampai bila-bila!</strong></p>
-            <a class='btn-wa' href='https://wa.me/601133087665'>📲 Tempah Sekarang (WhatsApp)</a>
+            <span class='badge'>PROMOSI KHAS UNTUK USAHAWAN KUIH RAYA 2027</span>
+            <h1>INGIN MENJUAL KUIH RAYA TETAPI BELUM MEMPUNYAI SALEPAGE? KAMI SEDIA MEMBANTU!</h1>
+            <p>Uruskan tempahan kuih raya dengan lebih kemas dan pantas serta yakinkan pelanggan anda. <strong>Bayar sekali sahaja dan gunakan selama-lamanya!</strong></p>
+            <a class='btn-wa' href='https://wa.me/601133087665'>📲 Tempah melalui WhatsApp</a>
             <img alt='Sekeluarga berbaju raya di meja penuh kuih raya' class='gambar gambar-hero' height='480' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/keluarga-raya.jpg' width='720'/>
         </div>
     </div>
@@ -91,38 +91,38 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class='container'>
         <!-- Masalah Peniaga -->
         <div class='section'>
-            <h2>Adakah Anda Menghadapi Masalah Ini Setiap Kali Musim Raya?</h2>
+            <h2>Adakah Anda Menghadapi Masalah Ini Setiap Musim Raya?</h2>
             <img alt='Anda nak jual kuih raya 2027 tapi salepage belum ada? Contoh salepage pada komputer riba dan telefon' class='gambar gambar-poster' height='894' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/poster-belum-ada.jpg' width='864'/>
-            <div class='pain-box'>❌ <strong>Penat balas mesej berulang kali:</strong> Pelanggan asyik tanya harga, berat, dan gambar kuih yang sama.</div>
-            <div class='pain-box'>❌ <strong>Gambar berterabur:</strong> Susah nak hantar satu-persatu gambar kuih dalam galeri telefon hingga pelanggan keliru.</div>
-            <div class='pain-box'>❌ <strong>Pelanggan ragu-ragu:</strong> Tiada katalog rasmi membuatkan pelanggan kurang yakin untuk membuat bayaran awal.</div>
+            <div class='pain-box'>❌ <strong>Penat membalas mesej yang sama:</strong> Pelanggan sering bertanya tentang harga, berat dan gambar kuih yang sama.</div>
+            <div class='pain-box'>❌ <strong>Gambar tidak tersusun:</strong> Gambar kuih perlu dicari dan dihantar satu per satu sehingga pelanggan keliru.</div>
+            <div class='pain-box'>❌ <strong>Pelanggan berasa ragu-ragu:</strong> Tanpa katalog rasmi, pelanggan kurang yakin untuk membuat bayaran awal.</div>
         </div>
 
         <!-- 5 Kelebihan -->
         <div class='section'>
-            <h2>5 Kelebihan Guna Salepage Jualan Kuih Raya</h2>
+            <h2>5 Kelebihan Menggunakan Salepage Kuih Raya</h2>
             <div class='kelebihan'>
             <img alt='Poster lima kelebihan guna salepage kuih raya, hanya RM150' class='gambar gambar-poster' height='1152' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/poster-kelebihan.jpg' width='864'/>
             <div class='benefit-grid'>
                 <div class='benefit-card'>
-                    <h3>1. Katalog Digital Tersusun</h3>
-                    <p>Semua jenis kuih raya, harga, dan penerangan disusun kemas dalam satu pautan (link) sahaja.</p>
+                    <h3>1. Katalog Digital yang Tersusun</h3>
+                    <p>Semua jenis kuih raya, harga dan penerangan disusun kemas dalam satu pautan sahaja.</p>
                 </div>
                 <div class='benefit-card'>
                     <h3>2. Tempahan Terus ke WhatsApp</h3>
-                    <p>Pelanggan hanya perlu klik butang tempah dan mesej pesanan akan terus masuk ke WhatsApp anda.</p>
+                    <p>Pelanggan hanya perlu menekan butang tempahan dan menghantar pesanan terus ke WhatsApp anda.</p>
                 </div>
                 <div class='benefit-card'>
-                    <h3>3. Tingkatkan Kredibiliti Bisnes</h3>
-                    <p>Bisnes anda nampak lebih profesional dan diyakini setanding jenama besar.</p>
+                    <h3>3. Meningkatkan Keyakinan Pelanggan</h3>
+                    <p>Perniagaan anda kelihatan lebih profesional dan dipercayai.</p>
                 </div>
                 <div class='benefit-card'>
-                    <h3>4. Bayar Sekali, Guna Sampai Bila-Bila</h3>
-                    <p>Tiada caj bulanan atau tahunan yang tersembunyi. Jimat kos jangka panjang!</p>
+                    <h3>4. Bayar Sekali, Guna Selama-lamanya</h3>
+                    <p>Tiada caj bulanan, caj tahunan atau caj tersembunyi. Anda dapat menjimatkan kos dalam jangka panjang.</p>
                 </div>
                 <div class='benefit-card'>
-                    <h3>5. Paparan Laju &amp; Mesra Telefon</h3>
-                    <p>Direka khas supaya ringan dan cantik apabila dibuka melalui telefon pintar pelanggan.</p>
+                    <h3>5. Pantas dan Mesra Telefon</h3>
+                    <p>Direka khas supaya mudah dibuka dan kemas pada telefon pintar pelanggan.</p>
                 </div>
             </div>
             </div>
@@ -131,7 +131,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <!-- Contoh Hasil Kerja -->
         <div class='section'>
             <h2>Contoh Hasil Kerja Kami</h2>
-            <p class='contoh-nota'>Buka laman contoh di bawah dan cuba buat tempahan sendiri.</p>
+            <p class='contoh-nota'>Buka laman contoh di bawah dan cuba sendiri cara membuat tempahan.</p>
             <div class='contoh-grid'>
                 <a class='contoh' href='https://dapurseribalang.blogspot.com' rel='noopener' target='_blank'>
                     <img alt='Paparan laman contoh Dapur Seri Balang' height='800' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@caeaca711dcc9922c0ba038022848d51afd0fbb4/salepage/gambar/contoh-dapur-seri-balang.jpg' width='1200'/>
@@ -155,23 +155,23 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
                 <h2>PAKEJ LENGKAP SALEPAGE KUIH RAYA</h2>
                 <p class='old-price'>Harga Biasa: RM300</p>
                 <div class='price-tag'>HANYA RM150</div>
-                <p><strong>(Bayar Sekali Sahaja • Guna Sampai Bila-Bila)</strong></p>
+                <p><strong>(Bayar Sekali Sahaja • Guna Selama-lamanya)</strong></p>
                 
                 <ul class='features-list'>
                     <li>✅ Rekaan moden bertema Hari Raya</li>
-                    <li>✅ Masukkan sehingga 15 jenis produk kuih raya</li>
-                    <li>✅ Butang tempahan terus ke WhatsApp</li>
-                    <li>✅ Siap pantas dalam masa 24 - 48 jam</li>
-                    <li>✅ Percuma bantuan teknikal asas</li>
+                    <li>✅ Memuatkan sehingga 15 jenis kuih raya</li>
+                    <li>✅ Butang tempahan yang terus ke WhatsApp</li>
+                    <li>✅ Siap dalam masa 24 hingga 48 jam</li>
+                    <li>✅ Bantuan teknikal asas secara percuma</li>
                 </ul>
                 <br/>
-                <a class='btn-wa' href='https://wa.me/601133087665'>🔥 Dapatkan Slot Promosi Sekarang</a>
+                <a class='btn-wa' href='https://wa.me/601133087665'>🔥 Dapatkan Tawaran Promosi</a>
             </div>
         </div>
     </div>
 
     <footer>
-        <p>© 2027 Servis Bina Website &amp; Salepage. Hubungi WhatsApp: 011-33087665</p>
+        <p>© 2027 Perkhidmatan Membina Laman Web &amp; Salepage. WhatsApp: 011-33087665</p>
     </footer>
 
 </body>
