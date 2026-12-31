@@ -2,9 +2,9 @@
 <!DOCTYPE html>
 <html b:css='false' b:js='false' b:responsive='true' b:version='2' lang='ms' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Teratak Melur</title>
+<title>BALANGRAYA</title>
 <meta name="description" content="Tempah kuih raya 2027: Almond London, tart nenas, semperit dan biskut suji." />
-<meta property="og:title" content="Teratak Melur" /><meta property="og:description" content="Kuih raya 2027. Pilih balang, pilih tarikh, hantar di WhatsApp." />
+<meta property="og:title" content="BALANGRAYA" /><meta property="og:description" content="Kuih raya 2027. Pilih balang, pilih tarikh, hantar di WhatsApp." />
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/melur/gambar/kongsi.jpg" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" />
 <b:skin><![CDATA[
@@ -95,7 +95,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 }).catch(function(){clearTimeout(had);buka()})})();
 //]]></script></head>
 <body>
-<div class="hero"><div class="in"><div class="nm">Teratak Melur</div><h1>Kuih raya 2027 untuk meja anda</h1><p>Empat kuih kegemaran dalam balang bertutup rapat. Pilih, tempah, dan kami hantar sebelum raya.</p><a class="btn" href="#kuih">Tempah kuih</a><small>Tempahan dibuka sehingga 28 Februari 2027</small></div><div class="pg" id="hero"></div></div><div class="sc"></div>
+<div class="hero"><div class="in"><div class="nm">BALANGRAYA</div><h1>Kuih raya 2027 untuk meja anda</h1><p>Empat kuih kegemaran dalam balang bertutup rapat. Pilih, tempah, dan kami hantar sebelum raya.</p><a class="btn" href="#kuih">Tempah kuih</a><small>Tempahan dibuka sehingga 28 Februari 2027</small></div><div class="pg" id="hero"></div></div><div class="sc"></div>
 <main>
 <section class="shop" id="kuih"><div class="in"><div><h2>Kuih dalam balang</h2><p class="ld">50 keping sebalang. Tahan sebulan di tempat kering.</p><div id="menu"></div><div class="set" id="set"></div></div>
 <aside id="pesanan" aria-label="Pesanan anda"><h2>Pesanan anda</h2><p id="none">Belum ada kuih. Tekan Tambah pada kuih yang anda suka.</p><div id="list"></div>
@@ -112,7 +112,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <section class="kad"><div class="in"><h2>Caj penghantaran</h2><ul><li><strong>RM10</strong>Semenanjung, setiap pesanan</li><li><strong>RM18</strong>Sabah, Sarawak dan Labuan, setiap pesanan</li><li><strong>Percuma</strong>Ambil sendiri, 10 pagi hingga 6 petang</li></ul><p class="n">Tempahan ditutup pada 28 Februari 2027, atau lebih awal jika slot penuh. Pesanan boleh ditukar atau dibatalkan selewatnya tujuh hari sebelum tarikh edaran.</p></div></section>
 <section class="tny"><div class="in"><h2>Yang selalu ditanya</h2><div class="g"><div><h3>Berapa lama kuih tahan?</h3><p>Sebulan dalam balang bertutup rapat, jauh dari panas dan lembap.</p></div><div><h3>Kalau kuih pecah?</h3><p>Ambil gambar pada hari terima dan WhatsApp kami. Balang yang rosak kami ganti.</p></div><div><h3>Ada kacang?</h3><p>Almond London mengandungi almond. Semua kuih dibuat di dapur yang sama, jadi beritahu kami jika ada alahan.</p></div><div><h3>Boleh buat hadiah?</h3><p>Boleh. Pilih set hadiah dan tulis ucapan anda di ruangan nota.</p></div></div></div></section>
 </main>
-<footer><div class="in"><b>Teratak Melur</b>WhatsApp: 012-345 6789 (nombor contoh)<br />Isnin hingga Sabtu, 10 pagi hingga 6 petang<small>Ini laman contoh. Nama kedai, kuih, harga dan terma boleh ditukar ikut kedai anda.</small></div></footer>
+<footer><div class="in"><b>BALANGRAYA</b>WhatsApp: 012-345 6789 (nombor contoh)<br />Isnin hingga Sabtu, 10 pagi hingga 6 petang<small>Ini laman contoh. Nama kedai, kuih, harga dan terma boleh ditukar ikut kedai anda.</small></div></footer>
 <a id="bar" href="#pesanan" hidden=""><span id="ft"></span><i>Semak pesanan</i></a>
 <div style="display:none"><b:section id="utama" showaddelement="no"></b:section></div>
 <script>//<![CDATA[
@@ -120,7 +120,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 {
 /* ===== TUKAR DI SINI UNTUK SETIAP PELANGGAN =====
    WA: nombor WhatsApp kedai, contoh '60xxxxxxxxx'. Kosong = pengguna pilih sendiri penerima. */
-const KEDAI='Teratak Melur',WA='';
+const KEDAI='BALANGRAYA',WA='';
 const HERO=[['https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/melur/gambar/pinggan-almond.webp','Sepinggan Almond London',1100,730],['https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/melur/gambar/pinggan-semperit.webp','Sepinggan semperit',1100,659],['https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/melur/gambar/pinggan-tart.webp','Sepinggan tart nenas gulung',1100,790]];
 const P=[
 {id:'almond',n:'Almond London',d:'Coklat pekat dengan almond bakar di tengah.',h:38,bg:'#f9bcc6',img:'https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/melur/gambar/balang-almond.webp'},
