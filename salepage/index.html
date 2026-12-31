@@ -44,6 +44,17 @@
         .gambar-poster { width: 100%; max-width: 440px; margin-bottom: 25px; }
         @media (min-width: 700px) { .kelebihan { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: center; } .kelebihan .gambar-poster { margin-bottom: 0; } }
 
+        /* Contoh hasil kerja */
+        .contoh-nota { margin-bottom: 20px; }
+        .contoh-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+        .contoh { display: block; background: #fff; color: #333; text-decoration: none; text-align: left; border: 1px solid #e0e0e0; border-radius: 14px; overflow: hidden; padding-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+        .contoh img { display: block; width: 100%; height: auto; border-bottom: 1px solid #e0e0e0; }
+        .contoh h3 { color: #2d6a4f; font-size: 1.15rem; margin: 16px 20px 4px; }
+        .contoh p { margin: 0 20px 14px; }
+        .contoh span { display: block; margin: 0 20px; padding: 11px; border: 2px solid #2d6a4f; border-radius: 50px; color: #1b4332; font-weight: bold; text-align: center; }
+        .contoh:hover span { background: #2d6a4f; color: #fff; }
+        @media (min-width: 700px) { .contoh-grid { grid-template-columns: 1fr 1fr; } }
+
         /* Footer */
         footer { text-align: center; padding: 25px 20px; font-size: 0.9rem; color: #666; border-top: 1px solid #eee; margin-top: 20px; }
     </style>
@@ -99,6 +110,26 @@
                     <p>Direka khas supaya ringan dan cantik apabila dibuka melalui telefon pintar pelanggan.</p>
                 </div>
             </div>
+            </div>
+        </div>
+
+        <!-- Contoh Hasil Kerja -->
+        <div class='section'>
+            <h2>Contoh Hasil Kerja Kami</h2>
+            <p class='contoh-nota'>Buka laman contoh di bawah dan cuba buat tempahan sendiri.</p>
+            <div class='contoh-grid'>
+                <a class='contoh' href='https://dapurseribalang.blogspot.com' rel='noopener' target='_blank'>
+                    <img alt='Paparan laman contoh Dapur Seri Balang' height='800' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@caeaca711dcc9922c0ba038022848d51afd0fbb4/salepage/gambar/contoh-dapur-seri-balang.jpg' width='1200'/>
+                    <h3>Dapur Seri Balang</h3>
+                    <p>Rekaan tradisional dalam warna hijau dan merah.</p>
+                    <span>Lihat laman contoh</span>
+                </a>
+                <a class='contoh' href='https://balangraya2027.blogspot.com' rel='noopener' target='_blank'>
+                    <img alt='Paparan laman contoh BALANGRAYA' height='800' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@caeaca711dcc9922c0ba038022848d51afd0fbb4/salepage/gambar/contoh-balangraya.jpg' width='1200'/>
+                    <h3>BALANGRAYA</h3>
+                    <p>Rekaan ceria dalam warna merah jambu.</p>
+                    <span>Lihat laman contoh</span>
+                </a>
             </div>
         </div>
 
