@@ -72,6 +72,7 @@ input,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid #c9
 .kad .n{margin-top:30px;padding-top:20px;border-top:2px dotted #c98d9b;max-width:none}
 .tny{padding-block:clamp(40px,5vw,68px)}
 .tny .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 56px;margin-top:28px}.tny p{margin-top:6px;color:var(--mut)}
+.tut{background:linear-gradient(#fff 170px,var(--p) 170px);text-align:center;padding-bottom:20px}.tut img{display:block;width:min(720px,100%);height:auto;margin:0 auto 28px;border:8px solid var(--m);border-radius:28px}.tut h2{color:var(--m);margin-bottom:22px}
 footer{background:var(--p);color:var(--k);text-align:center;padding-block:36px 110px}footer b{display:block;font:400 28px Caprasimo,Georgia,serif;color:var(--m)}footer small{display:block;font-size:15px;margin-top:14px}
 #bar{position:fixed;z-index:6;left:0;right:0;bottom:0;background:var(--m);color:#fff;text-decoration:none;font-weight:700;display:flex;justify-content:space-between;align-items:center;min-height:62px;padding:8px max(18px,calc(50vw - 584px))}#bar i{font-style:normal;background:var(--y);color:var(--k);padding:10px 16px;border-radius:12px}
 [hidden]{display:none!important}
@@ -95,6 +96,7 @@ footer{background:var(--p);color:var(--k);text-align:center;padding-block:36px 1
 <section class="cara"><div class="in"><h2>Senang saja nak tempah</h2><ol><li><h3>Tambah kuih</h3><p>Pilih balang atau set hadiah. Jumlah terus dikira.</p></li><li><h3>Pilih tarikh</h3><p>Tekan satu kad tarikh, isi poskod dan alamat anda.</p></li><li><h3>Hantar pesanan</h3><p>Pesanan lengkap masuk ke WhatsApp kami bersama resit.</p></li></ol></div></section>
 <section class="kad"><div class="in"><h2>Caj penghantaran</h2><ul><li><strong>RM10</strong>Semenanjung, setiap pesanan</li><li><strong>RM18</strong>Sabah, Sarawak dan Labuan, setiap pesanan</li><li><strong>Percuma</strong>Ambil sendiri, 10 pagi hingga 6 petang</li></ul><p class="n">Tempahan ditutup pada 28 Februari 2027, atau lebih awal jika slot penuh. Pesanan boleh ditukar atau dibatalkan selewatnya tujuh hari sebelum tarikh edaran.</p></div></section>
 <section class="tny"><div class="in"><h2>Yang selalu ditanya</h2><div class="g"><div><h3>Berapa lama kuih tahan?</h3><p>Sebulan dalam balang bertutup rapat, jauh dari panas dan lembap.</p></div><div><h3>Kalau kuih pecah?</h3><p>Ambil gambar pada hari terima dan WhatsApp kami. Balang yang rosak kami ganti.</p></div><div><h3>Ada kacang?</h3><p>Almond London mengandungi almond. Semua kuih dibuat di dapur yang sama, jadi beritahu kami jika ada alahan.</p></div><div><h3>Boleh buat hadiah?</h3><p>Boleh. Pilih set hadiah dan tulis ucapan anda di ruangan nota.</p></div></div></div></section>
+<section class="tut"><div class="in"><img id="kel" width="720" height="480" alt="Keluarga berbaju raya hijau di meja penuh kuih raya"><h2>Raya lebih meriah dengan kuih di meja</h2><a class="btn" href="#kuih">Tempah kuih</a></div></section>
 </main>
 <footer><div class="in"><b>BALANGRAYA</b>WhatsApp: 012-345 6789 (nombor contoh)<br>Isnin hingga Sabtu, 10 pagi hingga 6 petang<small>Ini laman contoh. Nama kedai, kuih, harga dan terma boleh ditukar ikut kedai anda.</small></div></footer>
 <a id="bar" href="#pesanan" hidden><span id="ft"></span><i>Semak pesanan</i></a>
@@ -103,6 +105,7 @@ footer{background:var(--p);color:var(--k);text-align:center;padding-block:36px 1
 /* ===== TUKAR DI SINI UNTUK SETIAP PELANGGAN =====
    WA: nombor WhatsApp kedai, contoh '60xxxxxxxxx'. Kosong = pengguna pilih sendiri penerima. */
 const KEDAI='BALANGRAYA',WA='';
+const KELUARGA='gambar/keluarga-raya.jpg';
 const HERO=[['gambar/pinggan-almond.webp','Sepinggan Almond London',1100,730],['gambar/pinggan-semperit.webp','Sepinggan semperit',1100,659],['gambar/pinggan-tart.webp','Sepinggan tart nenas gulung',1100,790]];
 const P=[
 {id:'almond',n:'Almond London',d:'Coklat pekat dengan almond bakar di tengah.',h:38,bg:'#f9bcc6',img:'gambar/balang-almond.webp'},
@@ -133,7 +136,7 @@ if(d.t){S.t=+d.t;draw();document.querySelector(`[data-t="${d.t}"]`).focus({preve
 $('pesanan').addEventListener('input',()=>{$('err').textContent='';sums()});
 $('wa').onclick=e=>{if(bad())e.preventDefault()};
 $('cp').onclick=async()=>{if(bad())return;try{await navigator.clipboard.writeText(text());$('cp').textContent='Teks sudah disalin'}catch{$('cp').textContent='Tidak dapat disalin, guna butang WhatsApp'}setTimeout(()=>$('cp').textContent='Salin teks pesanan',2500)};
-$('hero').innerHTML=HERO.map(h=>`<img src="${h[0]}" alt="${h[1]}" width="${h[2]}" height="${h[3]}">`).join('');
+$('kel').src=KELUARGA;$('hero').innerHTML=HERO.map(h=>`<img src="${h[0]}" alt="${h[1]}" width="${h[2]}" height="${h[3]}">`).join('');
 $('menu').innerHTML=P.filter(p=>!p.set).map(p=>`<article class="r"><i style="background:${p.bg}"><img src="${p.img}" alt="Sebalang ${p.n}"></i><div><h3>${p.n}</h3><p>${p.d}</p></div><div><b>${rm(p.h)}</b><span id="a-${p.id}"></span></div></article>`).join('');
 $('set').innerHTML=P.filter(p=>p.set).map(p=>`<article><img src="${p.img}" alt="${p.n}"><h3>${p.n}</h3><p>${p.d}</p><div><b>${rm(p.h)}</b><span id="a-${p.id}"></span></div></article>`).join('');
 const F=['pos','adr','nam','not'],hot=window.claude?.hot;hot?.snapshot?.(()=>({S,f:F.map(i=>$(i).value)}));
