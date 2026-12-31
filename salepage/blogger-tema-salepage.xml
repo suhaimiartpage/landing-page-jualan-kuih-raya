@@ -73,7 +73,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
             <h1>NAK JUAL KUIH RAYA TAPI MASIH TIADA SALEPAGE? KAMI BUATKAN UNTUK ANDA!</h1>
             <p>Urus tempahan kuih raya dengan lebih kemas, pantas &amp; meyakinkan pelanggan. <strong>Bayar sekali dan boleh guna sampai bila-bila!</strong></p>
             <a class='btn-wa' href='https://wa.me/601133087665'>📲 Tempah Sekarang (WhatsApp)</a>
-            <img alt='Sekeluarga berbaju raya di meja penuh kuih raya' class='gambar gambar-hero' height='480' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/salepage/gambar/keluarga-raya.jpg' width='720'/>
+            <img alt='Sekeluarga berbaju raya di meja penuh kuih raya' class='gambar gambar-hero' height='480' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/keluarga-raya.jpg' width='720'/>
         </div>
     </div>
 
@@ -81,7 +81,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <!-- Masalah Peniaga -->
         <div class='section'>
             <h2>Adakah Anda Menghadapi Masalah Ini Setiap Kali Musim Raya?</h2>
-            <img alt='Anda nak jual kuih raya 2027 tapi salepage belum ada? Contoh salepage pada komputer riba dan telefon' class='gambar gambar-poster' height='894' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/salepage/gambar/poster-belum-ada.jpg' width='864'/>
+            <img alt='Anda nak jual kuih raya 2027 tapi salepage belum ada? Contoh salepage pada komputer riba dan telefon' class='gambar gambar-poster' height='894' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/poster-belum-ada.jpg' width='864'/>
             <div class='pain-box'>❌ <strong>Penat balas mesej berulang kali:</strong> Pelanggan asyik tanya harga, berat, dan gambar kuih yang sama.</div>
             <div class='pain-box'>❌ <strong>Gambar berterabur:</strong> Susah nak hantar satu-persatu gambar kuih dalam galeri telefon hingga pelanggan keliru.</div>
             <div class='pain-box'>❌ <strong>Pelanggan ragu-ragu:</strong> Tiada katalog rasmi membuatkan pelanggan kurang yakin untuk membuat bayaran awal.</div>
@@ -91,7 +91,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div class='section'>
             <h2>5 Kelebihan Guna Salepage Jualan Kuih Raya</h2>
             <div class='kelebihan'>
-            <img alt='Poster lima kelebihan guna salepage kuih raya, hanya RM150' class='gambar gambar-poster' height='1152' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/salepage/gambar/poster-kelebihan.jpg' width='864'/>
+            <img alt='Poster lima kelebihan guna salepage kuih raya, hanya RM150' class='gambar gambar-poster' height='1152' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/poster-kelebihan.jpg' width='864'/>
             <div class='benefit-grid'>
                 <div class='benefit-card'>
                     <h3>1. Katalog Digital Tersusun</h3>
@@ -119,7 +119,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
         <!-- Tawaran Harga -->
         <div class='section'>
-            <img alt='Poster salepage kuih raya, bayar sekali RM150, WhatsApp 011-33087665' class='gambar gambar-poster' height='1152' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@main/salepage/gambar/poster-rm150.jpg' width='864'/>
+            <img alt='Poster salepage kuih raya, bayar sekali RM150, WhatsApp 011-33087665' class='gambar gambar-poster' height='1152' loading='lazy' src='https://cdn.jsdelivr.net/gh/suhaimiartpage/landing-page-jualan-kuih-raya@74c291be980fda2ac88f782c2db4a6db1b596a46/salepage/gambar/poster-rm150.jpg' width='864'/>
             <div class='pricing'>
                 <h2>PAKEJ LENGKAP SALEPAGE KUIH RAYA</h2>
                 <p class='old-price'>Harga Biasa: RM300</p>
